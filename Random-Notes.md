@@ -3,6 +3,7 @@
 ## Measurements
 * 128 fluid ounces in one US gallon.
 * 128 fluid ounces / 12oz = ~ 10.66
+* 1L _litre_ - ~ .26 of a gallon
 
 ## Randoms
 * campden tablets (_potassium or sodium metabisulfite_) kill chloramines and chlorine

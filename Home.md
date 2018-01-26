@@ -7,4 +7,5 @@
 * Bittering hops - are traditionally added at the beginning of the boil.
 * Flavoring hops - are added towards the end of the boil.
 * HERMS - Heat Exchange Recirculating Mash System
+* Attenuation - the percentage of sugars in the wort converted into alcohol
 

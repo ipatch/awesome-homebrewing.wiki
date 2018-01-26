@@ -1,4 +1,4 @@
-* An empty 5lb CO2 tank weights ~ 122oz
+* An empty 5lb CO2 tank weights ~ 122oz or _7.35lbs_
 
 ## Measurements
 * 128 fluid ounces in one US gallon.

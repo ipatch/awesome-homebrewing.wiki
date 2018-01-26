@@ -1,4 +1,9 @@
+## Warnings ⚠️
+* Strike / Sparge water should not exceed 170F because the husks will break down, and add off tastes to the brew
+
 ## Definitions
 * Decoction - is a process where a portion of the mash is removed from the mash tun, then boiled for a length of time and then added back to the mash tun.
 * Lovibond **_L_** - A scale used to rate the color of grains and extracts.
+* Bittering hops - are traditionally added at the beginning of the boil.
+* Flavoring hops are added towards the end of the boil.
 

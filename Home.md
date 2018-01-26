@@ -6,4 +6,5 @@
 * Lovibond **_L_** - A scale used to rate the color of grains and extracts.
 * Bittering hops - are traditionally added at the beginning of the boil.
 * Flavoring hops - are added towards the end of the boil.
+* HERMS - Heat Exchange Recirculating Mash System
 

@@ -7,3 +7,5 @@
 ## Randoms
 * campden tablets (_potassium or sodium metabisulfite_) kill chloramines and chlorine
 
+### Campden Tablets
+* use 1/2 of a campden tablet per 10 gal of water

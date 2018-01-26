@@ -8,6 +8,8 @@
 * Flavoring hops - are added towards the end of the boil.
 * HERMS - Heat Exchange Recirculating Mash System
 * Attenuation - the percentage of sugars in the wort converted into alcohol
+* Dry hoping - is adding dry hops to a brew after it has been removed from primary and racked into the secondary.
+
 
 ## Useful Links
 * [Convert brix to gravity](http://www.onebeer.net/refractometer.shtml)

@@ -9,3 +9,6 @@
 * HERMS - Heat Exchange Recirculating Mash System
 * Attenuation - the percentage of sugars in the wort converted into alcohol
 
+## Useful Links
+* [Convert brix to gravity](http://www.onebeer.net/refractometer.shtml)
+

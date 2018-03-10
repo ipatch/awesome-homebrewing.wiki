@@ -10,3 +10,10 @@
 
 ### Campden Tablets
 * use 1/2 of a campden tablet per 10 gal of water
+
+## Useful Links
+- [the handy dandy slow carbination chart](http://www.kegerators.com/carbonation-table.php)
+- [brix conversion calculator](https://www.brewersfriend.com/brix-converter/)
+- [What of beer should you drink](https://media.boingboing.net/wp-content/uploads/2014/10/tumblr_nd6x2jwAIf1qz6f9yo1_1280.jpg)
+
+

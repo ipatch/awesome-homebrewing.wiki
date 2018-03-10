@@ -12,5 +12,6 @@
 
 
 ## Useful Links
-* [Convert brix to gravity](http://www.onebeer.net/refractometer.shtml)
+- [Convert brix to gravity](http://www.onebeer.net/refractometer.shtml)
+- [homebrewtalk.com - building a keggle](http://www.homebrewing.com/articles/keggle/)
 

@@ -18,3 +18,10 @@
 ## Richard's Pumpkin Spice Ale AG
 > [Credit 💳 - homebrewtalk](https://www.homebrewtalk.com/forum/threads/richards-pumpkin-ale.23489/)
 
+## homebrewtalk _recipes_
+- [Tits-Up Imperial IPA](https://www.homebrewtalk.com/forum/threads/tits-up-imperial-ipa-3-time-medalist-2-golds-1-silver.92914/)
+
+## homebrewersassociation _recipes_
+- [Dollar to Döllnitz Gose](https://www.homebrewersassociation.org/homebrew-recipe/dollar-to-dollnitz-gose/)
+
+
